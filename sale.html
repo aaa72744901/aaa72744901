@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>正豐資產｜出售物件</title>
+<meta name="claude:search" content="正豐資產管理股份有限公司的出售物件網頁範本。訪客可瀏覽出售物件與照片位置，內容目前為示意資料。版面為簡潔的清單式房地產刊登頁。">
+<style>
+:root{color-scheme:light;--bg:#f5f7f6;--card:#fff;--ink:#17251f;--sub:#55665e;--line:#cfdad4;--brand:#135c43;--on:#fff;--rent:#1d5f8a;--sale:#9a3b2e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101814;--card:#18231e;--ink:#e8efeb;--sub:#a3b4ab;--line:#304039;--brand:#6fc3a0;--on:#0d1a14;--rent:#86c2ea;--sale:#f0a092}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101814;--card:#18231e;--ink:#e8efeb;--sub:#a3b4ab;--line:#304039;--brand:#6fc3a0;--on:#0d1a14;--rent:#86c2ea;--sale:#f0a092}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:52rem;margin:auto;padding:0 1.25rem}
+header{border-top:.5rem solid var(--brand);padding:2.5rem 0 1.5rem}
+h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.3;margin:0}
+p{margin:.25rem 0;color:var(--sub)}
+.tabs{display:flex;gap:.5rem;margin:0 0 1rem}
+button{font:inherit;padding:.4rem 1.2rem;border:1px solid var(--brand);background:transparent;color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--brand);color:var(--on)}
+ .photo{grid-column:1/-1;aspect-ratio:16/9;width:100%;object-fit:cover;display:grid;place-items:center;border:1px dashed var(--line);color:var(--sub);margin-bottom:.75rem}
+article{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--rent);padding:1.25rem;margin-bottom:.75rem}
+article[data-t="sale"]{border-left-color:var(--sale)}
+article[hidden]{display:none}
+h2{margin:0;font-size:1.2rem}
+.price{font-size:1.5rem;font-weight:700;color:var(--rent);text-align:right}
+[data-t="sale"] .price{color:var(--sale)}
+@media(max-width:34rem){article{grid-template-columns:1fr}.price{text-align:left}}
+footer{border-top:1px solid var(--line);margin-top:2rem;padding:1.5rem 0 2.5rem}
+a{color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>正豐資產管理<br>出售物件</h1>
+</header>
+<main>
+
+<!-- 新增物件：複製一段 article，data-t 填 rent（出租）或 sale（出售） -->
+<!-- 放照片：將 <div class="photo">物件照片</div> 換成 <img class="photo" src="照片檔名.jpg" alt="物件照片"> -->
+<h2>直潭區稀有三地釋放　價格亮眼</h2>
+<article data-t="sale">
+<img class="photo" style="object-fit:contain;aspect-ratio:auto;max-height:28rem" src="sale-1.jpg" alt="直潭一街 方正建地現況">
+<div><h2>直潭一街 方正建地</h2><p>出售，新北市新店區直潭一街</p><p>地號：直潭段直潭小段 25-15</p><p>60 坪，周邊環境清幽</p></div>
+<div class="price">每坪 40 萬</div>
+</article>
+<article data-t="sale">
+<img class="photo" style="object-fit:contain;aspect-ratio:auto;max-height:28rem" src="sale-2.jpg" alt="直潭七街 方正建地現況">
+<div><h2>直潭七街 方正建地</h2><p>出售，新北市新店區直潭七街</p><p>地號：364-40</p><p>60.5 坪，靜巷環境，適合自建</p></div>
+<div class="price">每坪 28.3 萬</div>
+</article>
+<article data-t="sale">
+<img class="photo" style="object-fit:contain;aspect-ratio:auto;max-height:28rem" src="sale-3.jpg" alt="直潭六街 雙基地現況">
+<div><h2>直潭六街 雙基地</h2><p>出售，新北市新店區直潭六街</p><p>地號 354-10：45.38 坪</p><p>地號 354-22：69.57 坪</p><p>可單售，也可整併共 114.95 坪</p></div>
+<div class="price">每坪 28.5 萬</div>
+</article>
+</main>
+<footer>
+<strong>正豐資產管理股份有限公司</strong>
+<p>聯絡人：王先生</p>
+<p>電話：<a href="tel:0928631568">0928-631568</a></p>
+<p>看屋請先來電預約。</p>
+</footer>
+</div>
+</body>
+</html>
